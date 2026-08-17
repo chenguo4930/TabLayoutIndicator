@@ -1,3 +1,5 @@
+
+
 ## TabLayoutIndicator
 自定义tablayout的指示器，实现粘连效果
 
@@ -61,7 +63,7 @@ dependencies {
 
 ```
 <!--固定宽度、设置颜色-->
-com.chengguo.indicator.TabLayoutIndicator
+<com.chengguo.indicator.TabLayoutIndicator
             android:id="@+id/tabLayoutIndicator1"
             android:background="#ffffff"
             android:layout_width="match_parent"
@@ -103,4 +105,3 @@ com.chengguo.indicator.TabLayoutIndicator
             app:indicator_color="#0c0c0e"
             app:indicator_scale="4.0"/>
 ```
-
